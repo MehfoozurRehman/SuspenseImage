@@ -31,8 +31,8 @@
     }
   },
   "scripts": {
-    "dev": "node initiate && vite",
-    "build": "node initiate && vite build"
+    "dev": "vite",
+    "build": "vite build"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.7.0",
